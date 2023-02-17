@@ -3,7 +3,7 @@ Siga **TODAS** las instrucciones **en orden**. Puede completar todas las instruc
 
 Antes de comenzar, asegúrese de que Actualizar complementos oficiales desde esté configurado en **Cualquier Repositorio**. También sugeriría configurar actualizaciones para **Notificar, pero no instale actualizaciones**. Permitiéndole elegir cuándo actualizar
 ![img](https://i.imgur.com/AaeJgtP.jpg)
-1. Instale repository.auramod.aio-1.0.zip desde https://github.com/andtv/andtv.github.io Puede agregarlo como fuente del administrador de archivos kodi.
+1. Instale repository.auramod.aio-1.0.zip desde https://andtv.github.io/tvban Puede agregarlo como fuente del administrador de archivos kodi.
 
 2. Instale el **repositorio BETA de Marcelveldt** y el **repositorio Alpha de jurialmunkey**, puede instalarlos DESDE *Auramod Repo AIO* que acaba de instalar. Instalar desde el repositorio > *Auramod Repo AIO* > *Repositorio de Add-on*
 
