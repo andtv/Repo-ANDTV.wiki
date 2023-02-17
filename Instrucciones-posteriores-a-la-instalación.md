@@ -14,4 +14,4 @@ Para cualquier complemento que use, es mejor si también ingresa cualquier clave
 
 Bueno para ir ! Ahora juega con la configuración de la skin y juega con las cosas. Comprenda que después de ciertas acciones, los atajos de la skin tendrán que reconstruir su menú. ¡siempre deja que esto se complete!
 
-######## **Fuente:** SerpentDrago
+###### **Fuente:** SerpentDrago
