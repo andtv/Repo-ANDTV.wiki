@@ -5,7 +5,7 @@ Antes de comenzar, asegúrese de que Actualizar complementos oficiales desde est
 ![img](https://i.imgur.com/AaeJgtP.jpg)
 1. Instale repository.auramod.aio-1.0.zip desde https://andtv.github.io/tvban Puede agregarlo como fuente del administrador de archivos kodi.
 
-2. Instale el **repositorio BETA de Marcelveldt** y el **repositorio Alpha de jurialmunkey**, puede instalarlos DESDE *Auramod Repo AIO* que acaba de instalar. Instalar desde el repositorio > *Auramod Repo AIO* > *Repositorio de Add-on*
+2. Instale el **repositorio BETA de Marcelveldt** y el **repositorio Alpha de jurialmunkey**, puede instalarlos DESDE *repository.Andtv-Nexus* que acaba de instalar. Instalar desde el repositorio > *repository.Andtv-Nexus* > *Repositorio de Add-on*
 
 3. Instale el **Skin Helper Service** desde el *repositorio BETA de Marcelveldt* yendo a instalar desde el repositorio > *Repositorio BETA de Marcelveldt* > *Context Menus* Espere a que se complete
 
@@ -13,7 +13,7 @@ Antes de comenzar, asegúrese de que Actualizar complementos oficiales desde est
 
 5. Instale **TheMovieDb Helper** desde el *Repositorio jurialmunkey Alpha* yendo a *instalar desde el repositorio> Repositorio jurialmunkey Alpha> Complementos de video* Espere a que se complete
 
-6. Instale **colorbox Script** desde *Auramod Repo AIO yendo a instalar desde el repositorio> Auramod Repo AIO > Complementos del programa >* Espere a que se complete
+6. Instale **colorbox Script** desde *repository.Andtv-Nexus yendo a instalar desde el repositorio> repository.Andtv-Nexus > Complementos del programa >* Espere a que se complete
 
 7. Instale **AuraMOD** desde *Auramod Repo AIO* yendo a *instalar desde el repositorio> Auramod Repo AIO> Look and feel> Skin* Espere a que se complete, cambiando las máscaras cuando se le solicite
 
