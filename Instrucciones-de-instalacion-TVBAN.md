@@ -17,3 +17,4 @@
 7. Instale **AuraMOD** desde *Auramod Repo AIO* yendo a *instalar desde el repositorio> Auramod Repo AIO> Look and feel> Skin* Espere a que se complete, cambiando las máscaras cuando se le solicite
 
 8. Reinicie Kodi después de pasar por el Wizard por primera vez de AuraMod
+
