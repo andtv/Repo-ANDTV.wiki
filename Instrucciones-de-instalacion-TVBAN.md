@@ -19,3 +19,4 @@ Antes de comenzar, asegúrese de que Actualizar complementos oficiales desde est
 
 8. Reinicie Kodi después de pasar por el Wizard por primera vez de AuraMod
 
+###### **Fuente:** SerpentDrago
