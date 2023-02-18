@@ -1,8 +1,9 @@
 Para obtener todas las calificaciones y las ilustraciones para que la máscara se vea mejor, querrá configurar el asistente TMDB con sus claves API y configurar algunas configuraciones
 
-Configuración> Configuración de máscara > Varios > Marque "Habilitar el monitor de servicio TMDBHelper" ingrese la descripción de la imagen aquí
+Configuración > Configuración de máscara > Varios > Marque "Habilitar el monitor de servicio TMDBHelper" ingrese la descripción de la imagen aquí
+![img][https://i.imgur.com/cjxREef.jpg]
 
-Configuración> Configuración de máscara> Configuración de API > "Configurar API de TMDBHelper" ingrese la descripción de la imagen aquí
+Configuración > Configuración de máscara> Configuración de API > "Configurar API de TMDBHelper" ingrese la descripción de la imagen aquí
 
 En la configuración de TMDBHelper, vaya a claves api, asegúrese de ingresar su clave API OMDb y su clave de cliente Fanart.tv, también marque todas las opciones "usar fanart.tv ...". Haga clic en Aceptar para guardar. 
 
