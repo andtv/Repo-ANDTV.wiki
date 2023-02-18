@@ -15,7 +15,7 @@ Antes de comenzar, asegúrese de que Actualizar complementos oficiales desde est
 
 6. Instale **colorbox Script** desde *repository.andtvbans yendo a instalar desde el repositorio> repository.andtvban > Complementos del programa >* Espere a que se complete
 
-7. Instale **AuraMOD.TVBAN** desde *andtvban Repo* yendo a *instalar desde el repositorio> andtvban Repo > Look and feel> Skin* Espere a que se complete, cambiando las máscaras cuando se le solicite
+7. Instale **AuraMOD.TVBAN** desde *andtvban Repo* yendo a *instalar desde el repositorio > andtvban Repo > Look and feel> Skin* Espere a que se complete, cambiando las máscaras cuando se le solicite
 
 8. Reinicie Kodi después de pasar por el Wizard por primera vez de AuraMod
 
