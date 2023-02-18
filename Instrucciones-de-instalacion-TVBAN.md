@@ -11,11 +11,11 @@ Antes de comenzar, asegúrese de que Actualizar complementos oficiales desde est
 
 4. Instale los **Skin Helper Service Widgets** desde el *repositorio BETA de Marcelveldt yendo a instalar desde el repositorio > Repositorio BETA de Marcelveldt > Complementos de video* Espere a que se complete
 
-5. Instale **TheMovieDb Helper** desde el *Repositorio jurialmunkey Alpha* yendo a *instalar desde el repositorio> Repositorio jurialmunkey Alpha> Complementos de video* Espere a que se complete
+5. Instale **TheMovieDb Helper** desde el *Repositorio jurialmunkey Alpha* yendo a *instalar desde el repositorio > Repositorio jurialmunkey Alpha> Complementos de video* Espere a que se complete
 
-6. Instale **colorbox Script** desde *repository.andtvbans yendo a instalar desde el repositorio> repository.andtvban > Complementos del programa >* Espere a que se complete
+6. Instale **colorbox Script** desde *repository.andtvban yendo a instalar desde el repositorio> repository.andtvban > Complementos del programa >* Espere a que se complete
 
-7. Instale **AuraMOD.TVBAN** desde *andtvban Repo* yendo a *instalar desde el repositorio > andtvban Repo > Look and feel> Skin* Espere a que se complete, cambiando las máscaras cuando se le solicite
+7. Instale **AuraMOD.TVBAN** desde *Repo andtvban * yendo a *instalar desde el repositorio > Repo andtvban > Look and feel > Skin* Espere a que se complete, cambiando las máscaras cuando se le solicite
 
 8. Reinicie Kodi después de pasar por el Wizard por primera vez de AuraMod
 
